@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read full article on DevBlog">
+  <title>Blog Post - DevBlog</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <!-- ============================================
+       NAVBAR
+       ============================================ -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="../index.html" class="navbar-logo">
+        Dev<span>Blog</span>
+      </a>
+
+      <div class="navbar-menu">
+        <a href="../index.html" class="navbar-link">Home</a>
+        <a href="blogs.html" class="navbar-link">Blogs</a>
+        <a href="about.html" class="navbar-link">About</a>
+        <a href="contact.html" class="navbar-link">Contact</a>
+        <a href="login.html" class="navbar-link auth-link">Login</a>
+        <a href="#" class="navbar-link logout-link" style="display: none;">Logout</a>
+
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">
+          <span class="theme-toggle-icon">🌙</span>
+        </button>
+      </div>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================
+       POST HEADER
+       ============================================ -->
+  <section class="post-header">
+    <div class="container">
+      <div class="post-header-content">
+        <span class="post-category">Category</span>
+        <h1 class="post-title">Blog Post Title</h1>
+        <div class="post-meta">
+          <span class="post-meta-item">
+            <img src="" alt="Author" class="author-avatar" style="width: 24px; height: 24px; border-radius: 50%;">
+            <span class="author-name">Author Name</span>
+          </span>
+          <span class="post-meta-item">📅 <span class="post-date">Date</span></span>
+          <span class="post-meta-item">⏱️ <span class="post-readtime">Read time</span></span>
+        </div>
+        <img src="" alt="Cover image" class="post-cover" id="post-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       POST CONTENT
+       ============================================ -->
+  <article class="post-content" id="post-content">
+    <div class="container">
+      <!-- Content loaded dynamically -->
+    </article>
+
+  <!-- ============================================
+       TAGS SECTION
+       ============================================ -->
+  <section class="section" style="padding-top: 0;">
+    <div class="container">
+      <div class="post-tags" id="post-tags">
+        <!-- Tags loaded dynamically -->
+      </div>
+
+      <!-- Author Info -->
+      <div class="post-author-section">
+        <img src="" alt="Author" class="post-author-avatar" id="author-avatar">
+        <div class="post-author-info">
+          <h4 id="author-name">Author Name</h4>
+          <p class="text-muted">Tech enthusiast and developer. Passionate about sharing knowledge and helping others learn.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       RELATED POSTS
+       ============================================ -->
+  <section class="section" style="background: var(--bg-secondary);">
+    <div class="container">
+      <h2 class="section-title">Related Posts</h2>
+      <div class="featured-grid related-posts-grid" id="related-posts">
+        <!-- Related posts loaded dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="footer-logo">DevBlog</a>
+          <p>A modern blogging platform for developers and tech enthusiasts. Share your knowledge, learn from others.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="GitHub">GH</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="blogs.html">All Blogs</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="blogs.html">Web Development</a></li>
+            <li><a href="blogs.html">JavaScript</a></li>
+            <li><a href="blogs.html">CSS</a></li>
+            <li><a href="blogs.html">Tutorials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="contact.html">Help Center</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="contact.html">Report Issue</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 DevBlog. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" aria-label="Scroll to top">↑</button>
+
+  <!-- JavaScript -->
+  <script src="../js/script.js"></script>
+  <script>
+    // ========================================
+    // SINGLE POST PAGE SPECIFIC SCRIPTS
+    // ========================================
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const post = loadSinglePost();
+
+      if (post) {
+        // Update author info
+        document.getElementById('author-avatar').src = post.authorAvatar;
+        document.getElementById('author-name').textContent = post.author;
+
+        // Update meta info
+        document.querySelector('.author-avatar').src = post.authorAvatar;
+        document.querySelector('.author-name').textContent = post.author;
+        document.querySelector('.post-date').textContent = post.date;
+        document.querySelector('.post-readtime').textContent = post.readTime;
+      }
+    });
+  </script>
+</body>
+</html>
